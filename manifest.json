@@ -1,0 +1,29 @@
+{
+  "name": "Extension ONU",
+  "description": "Chrome extension tool for ONU resources",
+  "version": "1.0",
+  "manifest_version": 3,
+  "permissions": [
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "*://*.onu.edu.ua/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.onu.edu.ua/*"
+      ],
+      "js": [
+        "content.js"
+      ]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Extension ONU"
+  }
+}
